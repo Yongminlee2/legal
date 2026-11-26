@@ -1,0 +1,75 @@
+<ko-KR>
+1.2.1 업데이트
+· 판을 시작할 때 광고가 뜨던 것을 없앴어요.
+· 광고는 스테이지를 깬 뒤에만 나와요.
+</ko-KR>
+<en-US>
+Version 1.2.1
+· No more ads when a stage starts.
+· Ads now appear only after you clear a stage.
+</en-US>
+<ja-JP>
+バージョン1.2.1
+· ステージ開始時の広告をなくしました。
+· 広告はステージクリア後にだけ表示されます。
+</ja-JP>
+<zh-CN>
+1.2.1 版本更新
+· 取消了关卡开始时的广告。
+· 广告现在只在通关后显示。
+</zh-CN>
+<zh-TW>
+1.2.1 版本更新
+· 取消了關卡開始時的廣告。
+· 廣告現在只會在過關後顯示。
+</zh-TW>
+<zh-HK>
+1.2.1 版本更新
+· 取消了關卡開始時的廣告。
+· 廣告現在只會在過關後顯示。
+</zh-HK>
+<es-ES>
+Versión 1.2.1
+· Ya no aparecen anuncios al empezar un nivel.
+· Los anuncios solo salen después de superar un nivel.
+</es-ES>
+<pt-BR>
+Versão 1.2.1
+· Não há mais anúncios ao começar uma fase.
+· Os anúncios agora aparecem só depois de concluir uma fase.
+</pt-BR>
+<de-DE>
+Version 1.2.1
+· Keine Werbung mehr beim Start eines Levels.
+· Werbung erscheint jetzt nur nach einem geschafften Level.
+</de-DE>
+<fr-FR>
+Version 1.2.1
+· Plus de publicité au début d’un niveau.
+· Les publicités n’apparaissent plus qu’après un niveau réussi.
+</fr-FR>
+<it-IT>
+Versione 1.2.1
+· Niente più pubblicità all’inizio di un livello.
+· Gli annunci compaiono solo dopo aver superato un livello.
+</it-IT>
+<ru-RU>
+Версия 1.2.1
+· Больше нет рекламы при запуске уровня.
+· Реклама теперь показывается только после прохождения уровня.
+</ru-RU>
+<id>
+Versi 1.2.1
+· Tidak ada lagi iklan saat level dimulai.
+· Iklan kini hanya muncul setelah level diselesaikan.
+</id>
+<vi>
+Phiên bản 1.2.1
+· Không còn quảng cáo khi bắt đầu màn chơi.
+· Quảng cáo giờ chỉ hiện sau khi qua màn.
+</vi>
+<th>
+เวอร์ชัน 1.2.1
+· ไม่มีโฆษณาตอนเริ่มด่านอีกแล้ว
+· โฆษณาจะแสดงหลังผ่านด่านเท่านั้น
+</th>
