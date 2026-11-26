@@ -63,56 +63,57 @@
   {
    "id": "com.peep.puzzle",
    "name": "삐약푸쉬 - 소코반퍼즐",
-   "desc": "알을 밀어 둥지에 넣는 병아리 소코반 퍼즐. 300스테이지에 매일 새 퍼즐까지.",
+   "desc": "알을 밀어 둥지에 넣는 병아리 소코반 퍼즐. 375스테이지에 매일 새 퍼즐까지.",
    "icon": "apps/icons/com.peep.puzzle.jpg",
+   "ios": "6821331692",
    "i18n": {
     "en": {
      "name": "Peep Push - Sokoban Puzzle",
-     "desc": "A chick pushes eggs into nests. 300 hand-verified levels, plus a new one daily."
+     "desc": "A chick pushes eggs into nests. 375 hand-verified levels, plus a new one daily."
     },
     "ja": {
      "name": "ピヨプッシュ - 倉庫番パズル",
-     "desc": "ヒヨコがタマゴを押して巣に入れる倉庫番パズル。300ステージ＋毎日の新問題。"
+     "desc": "ヒヨコがタマゴを押して巣に入れる倉庫番パズル。375ステージ＋毎日の新問題。"
     },
     "zh": {
      "name": "Peep Push - 推箱子谜题",
-     "desc": "小鸡把蛋推进窝里的推箱子谜题。300个关卡，外加每日新题。"
+     "desc": "小鸡把蛋推进窝里的推箱子谜题。375个关卡，外加每日新题。"
     },
     "zh_Hant": {
      "name": "Peep Push - 推箱子謎題",
-     "desc": "小雞把蛋推進窩裡的推箱子謎題。300個關卡，外加每日新題。"
+     "desc": "小雞把蛋推進窩裡的推箱子謎題。375個關卡，外加每日新題。"
     },
     "es": {
      "name": "Peep Push - Puzle Sokoban",
-     "desc": "Un pollito empuja huevos hasta los nidos. 300 niveles y un puzle nuevo cada día."
+     "desc": "Un pollito empuja huevos hasta los nidos. 375 niveles y un puzle nuevo cada día."
     },
     "pt": {
      "name": "Peep Push - Quebra-cabeça",
-     "desc": "Um pintinho empurra ovos até os ninhos. 300 fases e um desafio novo todo dia."
+     "desc": "Um pintinho empurra ovos até os ninhos. 375 fases e um desafio novo todo dia."
     },
     "de": {
      "name": "Peep Push - Sokoban Puzzle",
-     "desc": "Ein Küken schiebt Eier in Nester. 300 Level und jeden Tag ein neues Rätsel."
+     "desc": "Ein Küken schiebt Eier in Nester. 375 Level und jeden Tag ein neues Rätsel."
     },
     "fr": {
      "name": "Peep Push - Puzzle Sokoban",
-     "desc": "Un poussin pousse des œufs vers les nids. 300 niveaux et un puzzle chaque jour."
+     "desc": "Un poussin pousse des œufs vers les nids. 375 niveaux et un puzzle chaque jour."
     },
     "ru": {
      "name": "Peep Push - Сокобан",
-     "desc": "Цыплёнок толкает яйца в гнёзда. 300 уровней и новая головоломка каждый день."
+     "desc": "Цыплёнок толкает яйца в гнёзда. 375 уровней и новая головоломка каждый день."
     },
     "id": {
      "name": "Peep Push - Teka-teki Sokoban",
-     "desc": "Anak ayam mendorong telur ke sarang. 300 level dan teka-teki baru setiap hari."
+     "desc": "Anak ayam mendorong telur ke sarang. 375 level dan teka-teki baru setiap hari."
     },
     "vi": {
      "name": "Peep Push - Giải đố Sokoban",
-     "desc": "Gà con đẩy trứng vào tổ. 300 màn chơi và một câu đố mới mỗi ngày."
+     "desc": "Gà con đẩy trứng vào tổ. 375 màn chơi và một câu đố mới mỗi ngày."
     },
     "th": {
      "name": "Peep Push - ปริศนาโซโคบัน",
-     "desc": "ลูกเจี๊ยบดันไข่เข้ารัง 300 ด่าน พร้อมปริศนาใหม่ทุกวัน"
+     "desc": "ลูกเจี๊ยบดันไข่เข้ารัง 375 ด่าน พร้อมปริศนาใหม่ทุกวัน"
     }
    }
   },
